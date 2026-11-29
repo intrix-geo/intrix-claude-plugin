@@ -1,4 +1,14 @@
-# Intrix Claude plugin
+# Intrix GEO MCP: AI 검색 최적화(GEO) 개선 과제를 Claude·ChatGPT에서 진행하는 원격 MCP 서버
+
+**인트릭스 GEO MCP**는 AI 답변 측정에서 나온 개선 과제를 Claude·ChatGPT 같은 AI 앱 안으로 불러와, 홈페이지 수정안과 외부 채널 초안을 함께 쓰고 완료를 기록하는 원격 MCP 서버입니다. 인트릭스(intrix.kr)는 ChatGPT·Gemini 4종(구독자·일반 이용자)에서 질문마다 5회 반복 측정해 우리 회사가 추천·인용되는지, 빠졌다면 어디서 막혔는지 찾고 먼저 고칠 과제를 냅니다. 이 MCP는 그 과제를 측정, 과제, 초안, 완료 보고, 다음 측정 재확인으로 잇는 GEO 자동화 도구입니다.
+
+- MCP 주소: `https://intrix.kr/api/mcp` (OAuth, 인트릭스 고객 대시보드 계정)
+- 도구: `list_tasks`(과제 목록), `next_task`(다음 과제와 작업 지시서), `save_company_facts`(확인된 회사 정보 저장), `report_done`(게시 주소로 완료 보고), `task_results`(완료 과제의 전후 측정 결과), `list_brands`(여러 브랜드 계정)
+- 대상: 인트릭스 정기 비교 고객. 안내 https://intrix.kr/claude-connector , 가격 https://intrix.kr/pricing
+
+**Intrix GEO MCP** is a remote MCP server that brings generative engine optimization (GEO) tasks from Intrix AI-answer measurement into AI apps such as Claude and ChatGPT. It drafts website fixes and external-channel content for each task, records completion with the published URL, and lets the next measurement recheck the result. Endpoint: `https://intrix.kr/api/mcp` (OAuth with an Intrix customer account). Tools: `list_tasks`, `next_task`, `save_company_facts`, `report_done`, `task_results`, `list_brands`.
+
+## Claude 플러그인 / Claude plugin
 
 정기 비교 고객이 Claude에서 인트릭스 홈페이지 과제와 외부 채널 초안을 진행하고 게시 뒤 결과를 확인하는 플러그인입니다.
 
